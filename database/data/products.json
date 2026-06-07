@@ -1,0 +1,275 @@
+[
+    {
+        "name": "L.Butter",
+        "category": "Kue Lapis",
+        "selling_price": 350000.0,
+        "selling_price_half": 193000,
+        "buying_price": 245000
+    },
+    {
+        "name": "L.CAM/NAN,DURIAN",
+        "category": "Kue Lapis",
+        "selling_price": 450000.0,
+        "selling_price_half": 248000,
+        "buying_price": 315000
+    },
+    {
+        "name": "L.Coklat Nutela",
+        "category": "Kue Lapis",
+        "selling_price": 410000.0,
+        "selling_price_half": 226000,
+        "buying_price": 287000
+    },
+    {
+        "name": "L.Cranberry / Mix",
+        "category": "Kue Lapis",
+        "selling_price": 380000.0,
+        "selling_price_half": 209000,
+        "buying_price": 266000
+    },
+    {
+        "name": "L.Keju /Chesse",
+        "category": "Kue Lapis",
+        "selling_price": 370000.0,
+        "selling_price_half": 204000,
+        "buying_price": 259000
+    },
+    {
+        "name": "L.Mocha",
+        "category": "Kue Lapis",
+        "selling_price": 370000.0,
+        "selling_price_half": 204000,
+        "buying_price": 259000
+    },
+    {
+        "name": "L.Original",
+        "category": "Kue Lapis",
+        "selling_price": 220000.0,
+        "selling_price_half": 121000,
+        "buying_price": 154000
+    },
+    {
+        "name": "L.Pandan Coklat",
+        "category": "Kue Lapis",
+        "selling_price": 370000.0,
+        "selling_price_half": 204000,
+        "buying_price": 259000
+    },
+    {
+        "name": "L.Prunes Butter",
+        "category": "Kue Lapis",
+        "selling_price": 380000.0,
+        "selling_price_half": 209000,
+        "buying_price": 266000
+    },
+    {
+        "name": "L.Rainbow",
+        "category": "Kue Lapis",
+        "selling_price": 370000.0,
+        "selling_price_half": 204000,
+        "buying_price": 259000
+    },
+    {
+        "name": "L.Rempah",
+        "category": "Kue Lapis",
+        "selling_price": 370000.0,
+        "selling_price_half": 204000,
+        "buying_price": 259000
+    },
+    {
+        "name": "Cake Pisang",
+        "category": "Lain-lain",
+        "selling_price": 65000.0,
+        "selling_price_half": null,
+        "buying_price": 45500
+    },
+    {
+        "name": "Bagelen Plastik Besar",
+        "category": "Makanan & Cemilan",
+        "selling_price": 70000.0,
+        "selling_price_half": null,
+        "buying_price": 49000
+    },
+    {
+        "name": "Bagelen Plastik Kecil",
+        "category": "Makanan & Cemilan",
+        "selling_price": 35000.0,
+        "selling_price_half": null,
+        "buying_price": 24500
+    },
+    {
+        "name": "Bika Ambon Besar",
+        "category": "Lain-lain",
+        "selling_price": 220000.0,
+        "selling_price_half": null,
+        "buying_price": 154000
+    },
+    {
+        "name": "Bika Ambon Kecil",
+        "category": "Lain-lain",
+        "selling_price": 115000.0,
+        "selling_price_half": null,
+        "buying_price": 80500
+    },
+    {
+        "name": "Lemper Cup",
+        "category": "Makanan & Cemilan",
+        "selling_price": 50000.0,
+        "selling_price_half": null,
+        "buying_price": 35000
+    },
+    {
+        "name": "Luti Gendang 20 pcs",
+        "category": "Makanan & Cemilan",
+        "selling_price": 80000.0,
+        "selling_price_half": null,
+        "buying_price": 56000
+    },
+    {
+        "name": "Pancake Durian",
+        "category": "Makanan & Cemilan",
+        "selling_price": 120000.0,
+        "selling_price_half": null,
+        "buying_price": 84000
+    },
+    {
+        "name": "Risoles Frozen",
+        "category": "Makanan & Cemilan",
+        "selling_price": 40000.0,
+        "selling_price_half": null,
+        "buying_price": 28000
+    },
+    {
+        "name": "Semprong botol",
+        "category": "Makanan & Cemilan",
+        "selling_price": 100000.0,
+        "selling_price_half": null,
+        "buying_price": 70000
+    },
+    {
+        "name": "Otak -Otak",
+        "category": "Makanan & Cemilan",
+        "selling_price": 100000.0,
+        "selling_price_half": null,
+        "buying_price": 70000
+    },
+    {
+        "name": "Manisan",
+        "category": "Makanan & Cemilan",
+        "selling_price": 50000.0,
+        "selling_price_half": null,
+        "buying_price": 35000
+    },
+    {
+        "name": "Emping mentah",
+        "category": "Makanan & Cemilan",
+        "selling_price": 100000.0,
+        "selling_price_half": null,
+        "buying_price": 70000
+    },
+    {
+        "name": "Emping sultan",
+        "category": "Makanan & Cemilan",
+        "selling_price": 100000.0,
+        "selling_price_half": null,
+        "buying_price": 70000
+    },
+    {
+        "name": "Kerupuk",
+        "category": "Makanan & Cemilan",
+        "selling_price": 45000.0,
+        "selling_price_half": null,
+        "buying_price": 31500
+    },
+    {
+        "name": "Kerupuk",
+        "category": "Makanan & Cemilan",
+        "selling_price": 35000.0,
+        "selling_price_half": null,
+        "buying_price": 24500
+    },
+    {
+        "name": "Kripik N. /Salak Besar",
+        "category": "Makanan & Cemilan",
+        "selling_price": 50000.0,
+        "selling_price_half": null,
+        "buying_price": 35000
+    },
+    {
+        "name": "Kerupuk Mentah",
+        "category": "Makanan & Cemilan",
+        "selling_price": 120000.0,
+        "selling_price_half": null,
+        "buying_price": 84000
+    },
+    {
+        "name": "Kacang Tari",
+        "category": "Makanan & Cemilan",
+        "selling_price": 45000.0,
+        "selling_price_half": null,
+        "buying_price": 31500
+    },
+    {
+        "name": "Kacang Bali",
+        "category": "Makanan & Cemilan",
+        "selling_price": 35000.0,
+        "selling_price_half": null,
+        "buying_price": 24500
+    },
+    {
+        "name": "Bawang Goreng",
+        "category": "Lain-lain",
+        "selling_price": 70000.0,
+        "selling_price_half": null,
+        "buying_price": 49000
+    },
+    {
+        "name": "Black garlic",
+        "category": "Lain-lain",
+        "selling_price": 120000.0,
+        "selling_price_half": null,
+        "buying_price": 84000
+    },
+    {
+        "name": "Kopi Luwak",
+        "category": "Minuman",
+        "selling_price": 100000.0,
+        "selling_price_half": null,
+        "buying_price": 70000
+    },
+    {
+        "name": "Teh Botol",
+        "category": "Minuman",
+        "selling_price": 70000.0,
+        "selling_price_half": null,
+        "buying_price": 49000
+    },
+    {
+        "name": "Teh Bungkus",
+        "category": "Minuman",
+        "selling_price": 100000.0,
+        "selling_price_half": null,
+        "buying_price": 70000
+    },
+    {
+        "name": "Tesmi Besar",
+        "category": "Lain-lain",
+        "selling_price": 80000.0,
+        "selling_price_half": null,
+        "buying_price": 56000
+    },
+    {
+        "name": "Ny.Siok",
+        "category": "Lain-lain",
+        "selling_price": 180000.0,
+        "selling_price_half": null,
+        "buying_price": 126000
+    },
+    {
+        "name": "Madu hutan",
+        "category": "Lain-lain",
+        "selling_price": 200000.0,
+        "selling_price_half": null,
+        "buying_price": 140000
+    }
+]

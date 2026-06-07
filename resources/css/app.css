@@ -1,0 +1,82 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  /* Smooth scrolling and compact base font scaling */
+  html {
+    scroll-behavior: smooth;
+    font-size: 13.5px !important;
+  }
+
+  /* Compact text size globally */
+  body {
+    @apply text-sm !important;
+  }
+
+  /* Premium inputs styling */
+  input[type="text"],
+  input[type="email"],
+  input[type="password"],
+  input[type="number"],
+  input[type="date"],
+  input[type="tel"],
+  input[type="url"],
+  select,
+  textarea {
+    @apply border-slate-200 rounded-xl px-4 py-2.5 text-sm transition-all duration-200 ease-in-out shadow-sm bg-slate-50/30 !important;
+  }
+
+  /* Premium focus effects */
+  input[type="text"]:focus,
+  input[type="email"]:focus,
+  input[type="password"]:focus,
+  input[type="number"]:focus,
+  input[type="date"]:focus,
+  input[type="tel"]:focus,
+  input[type="url"]:focus,
+  select:focus,
+  textarea:focus {
+    @apply border-emerald-500 bg-white ring-4 ring-emerald-500/10 outline-none shadow-md !important;
+  }
+
+  /* Label improvements */
+  label {
+    @apply text-slate-500 text-xs font-semibold tracking-wider uppercase mb-1.5 transition-colors duration-200 !important;
+  }
+}
+
+@layer components {
+  /* Custom glass card style */
+  .premium-card {
+    @apply bg-white border border-slate-100 rounded-2xl shadow-xl shadow-slate-100/40 p-6 transition-all duration-300 hover:shadow-2xl hover:shadow-slate-100/60 !important;
+  }
+
+  /* Custom premium button */
+  .premium-btn-primary {
+    @apply bg-emerald-500 hover:bg-emerald-600 text-white font-medium rounded-xl px-5 py-2.5 shadow-md shadow-emerald-500/10 hover:shadow-lg hover:shadow-emerald-500/20 active:scale-[0.98] transition-all duration-150 !important;
+  }
+
+  /* Vue-select premium adjustments */
+  .vs__dropdown-toggle {
+    @apply border-slate-200 rounded-xl px-2 py-1.5 text-sm transition-all duration-200 ease-in-out shadow-sm bg-slate-50/30 !important;
+  }
+  .vs--open .vs__dropdown-toggle {
+    @apply border-emerald-500 bg-white ring-4 ring-emerald-500/10 outline-none shadow-md !important;
+  }
+  .vs__dropdown-menu {
+    @apply border border-slate-100 rounded-xl shadow-xl mt-1 py-1.5 text-sm !important;
+  }
+  .vs__dropdown-option--highlight {
+    @apply bg-emerald-500 text-white !important;
+  }
+}
+
+/* Hide scrollbar utility */
+.no-scrollbar::-webkit-scrollbar {
+  display: none !important;
+}
+.no-scrollbar {
+  -ms-overflow-style: none !important;  /* IE and Edge */
+  scrollbar-width: none !important;  /* Firefox */
+}
